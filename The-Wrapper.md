@@ -1,5 +1,8 @@
 # The-Wrapper
 
+# Info
+Because the package isn't yet published, you can't use npm i. Replace pname with the location you have the index.js in
+
 To use our api, you need to obtain a API-Key at https://console.cloud.google.com/apis/dashboard and activate the youtube-data-api v3.
 
 To create a knew client, you need to first install our package with `npm i <pname>`. Then you can obtain the client using `const {client} = require("pname")`.
