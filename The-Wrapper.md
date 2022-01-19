@@ -73,10 +73,17 @@ calidateObject(obj, template) validate, if the structure and value type is equiv
 The ArrayList adds a few methods to the Array:
 
 `append(element)` Appends an element to the list
+
 `clear` clears the ArrayList
+
 `add(array|arraylist)` adds a array or arraylist to the current one
+
 `remove(element)` removes the element from the list
+
 `removeAt(index)` removes the element at the specified index
+
 `search(query)` returns a list of elements, that got searched. query is a function which can take up to 3 parameters: Element (the current element), index (the index of the element in the object, starting at zero) and the object itself. It should return if the element should be added to the returned list
+
 `filter_(function)` copys the current list and replaces the elements with the one, the function returns. Upon that, the new list is returned. function is a function which can take up to 3 parameters: Element (the current element), index (the index of the element in the object, starting at zero) and the object itself. It should return the element which comes at current position.
+
 `random(amount[standard=1])` adds the specified amount of random numbers to the current list.
