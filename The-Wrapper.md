@@ -5,7 +5,7 @@ Because the package isn't yet published, you can't use npm i. Replace pname with
 
 To use our API, you need to obtain an API-Key at https://console.cloud.google.com/apis/dashboard and activate the youtube-data-API v3.
 
-To create a knew client, you need to first install our package with `npm i <pname>`. Then you can obtain the client using `const {client} = require("pname")`.
+To create a kek new client, you need to first install our package with `npm i <pname>`. Then you can obtain the client using `const {client} = require("pname")`.
 
 To now create a new instance, you have to use `const API = client()` or `const API = client()`
 
