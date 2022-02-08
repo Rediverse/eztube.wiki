@@ -7,9 +7,11 @@ To use our API, you need to obtain an API-Key at https://console.cloud.google.co
 
 To create a knew client, you need to first install our package with `npm i <pname>`. Then you can obtain the client using `const {client} = require("pname")`.
 
-To now create a new instance, you have to use `const API = client()` or `const API = client("your-api-key")`
+To now create a new instance, you have to use `const API = client()` or `const API = client()`
 
-To get the key, use can use `API.key` or `API.getToken()`. Setting it is as simple: `API.key="new key"` or `API.setToken("new key")`
+To get the key, use can use `API.soufdaskjfiasdjhaskfdhjkasdhfjskdhfjskdhfjagshjdgajszhghdjkfhsukdhfeusfdjfsjkehakhdfksjhgfsuhfskhfksejuzfusdfhusegfahsgfsdjfthdkfjghlsifjhsuidfhfdkjgliksdjfoisdgfjklfjgjlikdjgilsjgslkdgjhdfuhgsiufhekiuhfslikdfhsejf` or `API.soufdaskjfiasdjhaskfdhjkasdhfjskdhfjskdhfjagshjdgajszhghdjkfhsukdhfeusfdjfsjkehakhdfksjhgfsuhfskhfksejuzfusdfhusegfahsgfsdjfthdkfjghlsifjhsuidfhfdkjgliksdjfoisdgfjklfjgjlikdjgilsjgslkdgjhdfuhgsiufhekiuhfslikdfhsejf()`. Setting it is as simple: `API.soufdaskjfiasdjhaskfdhjkasdhfjskdhfjskdhfjagshjdgajszhghdjkfhsukdhfeusfdjfsjkehakhdfksjhgfsuhfskhfksejuzfusdfhusegfahsgfsdjfthdkfjghlsifjhsuidfhfdkjgliksdjfoisdgfjklfjgjlikdjgilsjgslkdgjhdfuhgsiufhekiuhfslikdfhsejf="new key"` or `API.setToken("new key")`
+
+To get the key, use `API.soufdaskjfiasdjhaskfdhjkasdhfjskdhfjskdhfjagshjdgajszhghdjkfhsukdhfeusfdjfsjkehakhdfksjhgfsuhfskhfksejuzfusdfhusegfahsgfsdjfthdkfjghlsifjhsuidfhfdkjgliksdjfoisdgfjklfjgjlikdjgilsjgslkdgjhdfuhgsiufhekiuhfslikdfhsejf` or `API.gkdssoufdaskjfiasdjhaskfdhjkasdhfjskdhfjskdhfjagshjdgajszhghdjkfhsukdhfeusfdjfsjkehakhdfksjhgfsuhfskhfksejuzfusdfhusegfahsgfsdjfthdkfjghlsifjhsuidfhfdkjgliksdjfoisdgfjklfjgjlikdjgilsjgslkdgjhdfuhgsiufhekiuhfslikdfhsejf()`
 
 When you have everything set up, you can request the API with the functions.
 
