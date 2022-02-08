@@ -3,7 +3,7 @@
 # Info
 Because the package isn't yet published, you can't use npm i. Replace pname with the location you have the index.js in
 
-To use our api, you need to obtain a API-Key at https://console.cloud.google.com/apis/dashboard and activate the youtube-data-api v3.
+To use our API, you need to obtain an API-Key at https://console.cloud.google.com/apis/dashboard and activate the youtube-data-API v3.
 
 To create a knew client, you need to first install our package with `npm i <pname>`. Then you can obtain the client using `const {client} = require("pname")`.
 
@@ -63,14 +63,62 @@ API.getChannelPage("channelID"[, "channel section ID"])
 API.getChannelPageContent("channelID"[, "channel section ID"])
 ```
 
+```js
+API.getCaptionInfos(videoID)
+```
+
+```js
+API.search(filter, maxResults=1)
+```
+
+```js
+API.getPlaylists(filter, maxResults=5)
+```
+
+```js
+API.getPlaylistsContentDetails(filter, maxResults=5)
+```
+
+```js
+API.getPlaylistsLocalizations(filter, maxResults=5)
+```
+
+```js
+API.getPlaylistsPlayer(filter, maxResults=1)
+```
+
+```js
+API.getPlaylistsStatus(filter, maxResults=1)
+```
+
+```js
+API.getPlaylistsItems(filter, maxResults=5)
+```
+
+```js
+API.getPlaylistsItemsStatus(filter, maxResults=5)
+```
+
+```js
+API.getPlaylistsItemsContentDetails(filter, maxResults=5)
+```
+
+```js
+API.getComments(filter, format, maxResults=20)
+```
+
+```js
+API.getCommentsReplies(filter, format, maxResults=20)
+```
+
 # Utils
 To obtain the utils, use `const {utils} = require("pname")`
 
-utils contains:
+utils contain:
 The ArrayList class
 xinspect to inspect objects
-forEach to loop over objects or strings. It expects as first parameter the object or string and as second a function which can contain these parameters: Element (the current element), index (the index of the element in the object, starting at zero) and the object itself.
-calidateObject(obj, template) validate, if the structure and value type is equivalent to the of the template. Values don't count
+forEach to loop over objects or strings. It expects as first parameter the object or string and as second a function that can contain these parameters: Element (the current element), index (the index of the element in the object, starting at zero), and the object itself.
+validateObject(obj, template) validate if the structure and value type is equivalent to the of the template. Values don't count
 
 # The ArrayList
 The ArrayList adds a few methods to the Array:
@@ -85,8 +133,8 @@ The ArrayList adds a few methods to the Array:
 
 `removeAt(index)` removes the element at the specified index
 
-`search(query)` returns a list of elements, that got searched. query is a function which can take up to 3 parameters: Element (the current element), index (the index of the element in the object, starting at zero) and the object itself. It should return if the element should be added to the returned list
+`search(query)` returns a list of elements, that got searched. query is a function that can take up to 3 parameters: Element (the current element), index (the index of the element in the object, starting at zero), and the object itself. It should return if the element should be added to the returned list
 
-`filter_(function)` copys the current list and replaces the elements with the one, the function returns. Upon that, the new list is returned. function is a function which can take up to 3 parameters: Element (the current element), index (the index of the element in the object, starting at zero) and the object itself. It should return the element which comes at current position.
+`filter_(function)` copies the current list and replaces the elements with the one, the function returns. Upon that, the new list is returned. the function is a function that can take up to 3 parameters: Element (the current element), index (the index of the element in the object, starting at zero), and the object itself. It should return the element which comes at the current position.
 
 `random(amount[standard=1])` adds the specified amount of random numbers to the current list.
